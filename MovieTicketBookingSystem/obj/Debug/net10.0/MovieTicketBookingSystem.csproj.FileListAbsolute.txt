@@ -1,0 +1,14 @@
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\bin\Debug\net10.0\MovieTicketBookingSystem.exe
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\bin\Debug\net10.0\MovieTicketBookingSystem.deps.json
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\bin\Debug\net10.0\MovieTicketBookingSystem.runtimeconfig.json
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\bin\Debug\net10.0\MovieTicketBookingSystem.dll
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\bin\Debug\net10.0\MovieTicketBookingSystem.pdb
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.AssemblyInfoInputs.cache
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.AssemblyInfo.cs
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.csproj.CoreCompileInputs.cache
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.dll
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\refint\MovieTicketBookingSystem.dll
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.pdb
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\MovieTicketBookingSystem.genruntimeconfig.cache
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP03\MovieTicketBookingSystem\obj\Debug\net10.0\ref\MovieTicketBookingSystem.dll

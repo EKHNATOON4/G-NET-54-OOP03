@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../MovieTicketBookingSystem/MovieTicketBookingSystem.csproj" />
+  <Project Path="Part 1/Part 1.csproj" />
+</Solution>
